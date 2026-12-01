@@ -13,3 +13,13 @@ tasks {
         gradleVersion = "9.9.3"
     }
 }
+
+tasks.withType<JavaCompile>().configureEach {
+    options.release.set(26)
+}
+
+kotlin {
+    compilerOptions {
+        jvmTarget.set(org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_26)
+    }
+}
